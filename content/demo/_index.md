@@ -16,4 +16,5 @@ I'd like you to set up a local vector database using these sources. They may be 
 - When I add new sources, you extract the text and metadata and add it to the database.
 - I can ask you questions and you answer them based on the source material
 - I can have you identify potential sources to cite for claims in my writing that don't yet have footnotes or citations.
-- Let's make it a rule that whenever you draw upon these sources to answer a question, you always reference back to the source and page number and include the excerpts from the sources that support any claim you are making.
+
+Let's make it a rule that whenever you draw upon these sources to answer a question, you always reference back to the source and page number and include the excerpts from the sources that support any claim you are making.
