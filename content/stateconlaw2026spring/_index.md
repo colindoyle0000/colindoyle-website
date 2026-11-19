@@ -1,6 +1,10 @@
 ---
 linktitle: Welcome to State Constitutional Law!
 title: State Constitutional Law (Spring 2026)
+# SEO only (not shown on the page): search/AI description and course metadata
+summary: "Free, openly licensed (CC BY-NC-SA) State Constitutional Law course materials from Professor Colin Doyle at Loyola Law School, Los Angeles: syllabus, readings, and class slides on state constitutional interpretation, federal and state power, equality, due process, criminal procedure, education rights, voting, environmental rights, administrative law, local government, and constitutional amendment."
+course_seo:
+  about: ["State constitutional law", "Constitutional law"]
 type: book # Do not modify.
 toc: false
 ---

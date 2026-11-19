@@ -1,6 +1,10 @@
 ---
 linktitle: Law and AI Lab
 title: Law and AI Lab (Spring 2026)
+# SEO only (not shown on the page): search/AI description and course metadata
+summary: "Free, openly licensed (CC BY-NC-SA) materials for the Law and AI Lab, a law school course by Professor Colin Doyle at Loyola Law School, Los Angeles, on large language models, legal reasoning, legal automation, and building and evaluating AI tools for legal work."
+course_seo:
+  about: ["Artificial intelligence and law", "Large language models", "Legal technology"]
 type: book # Do not modify.
 toc: false
 ---

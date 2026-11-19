@@ -1,3 +1,6 @@
+---
+private: true # SEO: unlinked duplicate, keep out of search results
+---
 theme: Colin Fall 2022
 autoscale: true
 slidenumbers: true

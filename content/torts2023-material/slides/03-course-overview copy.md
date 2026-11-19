@@ -1,3 +1,6 @@
+---
+private: true # SEO: unlinked duplicate, keep out of search results
+---
 autoscale: true
 slidenumbers: true
 Footer: 

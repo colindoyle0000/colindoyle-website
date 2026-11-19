@@ -1,0 +1,34 @@
+{{/*
+  Overrides the theme's jsonld/article.html. The theme version lists only the
+  site owner as author; for papers we emit a ScholarlyArticle with every
+  co-author, the venue, DOI and PDF so search engines and AI tools can cite
+  the work accurately.
+*/}}
+{{- $page := .page }}
+{{ $summary := .summary }}
+{{ $sch := $page.Params.scholar | default dict }}
+{{ $pdf := $page.Resources.GetMatch (printf "%s.pdf" $page.File.ContentBaseName) }}
+{{ $authors := slice }}
+{{ range $page.Params.authors }}
+  {{ $authors = $authors | append (dict "@type" "Person" "name" (cond (eq . "admin") "Colin Doyle" .)) }}
+{{ end }}
+{{ $venue := $sch.journal | default $sch.conference | default $sch.book | default $sch.institution }}
+{{ $schema := cond (eq $page.Type "publication") (cond (isset $sch "institution") "Report" "ScholarlyArticle") "Article" }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ $schema }},
+  "mainEntityOfPage": { "@type": "WebPage", "@id": {{ $page.Permalink }} },
+  "headline": {{ $page.Title }},
+  "name": {{ $page.Title }},
+  "datePublished": {{ $page.Date.Format "2006-01-02" }},
+  "author": {{ $authors }},
+  {{- with $venue }}"isPartOf": { "@type": "PublicationIssue", "name": {{ . }}{{ with $sch.volume }}, "volumeNumber": {{ . }}{{ end }} },{{ end }}
+  {{- with $page.Params.doi }}"identifier": {{ printf "https://doi.org/%s" . }}, "sameAs": {{ printf "https://doi.org/%s" . }},{{ end }}
+  {{- with $pdf }}"encoding": { "@type": "MediaObject", "contentUrl": {{ .Permalink }}, "encodingFormat": "application/pdf" },{{ end }}
+  {{- with $page.Params.tags }}"keywords": {{ delimit . ", " }},{{ end }}
+  "inLanguage": "en",
+  "abstract": {{ $page.Params.abstract | default $summary }},
+  "description": {{ $summary }}
+}
+</script>

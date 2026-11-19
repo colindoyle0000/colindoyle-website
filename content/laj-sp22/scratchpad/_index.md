@@ -1,4 +1,5 @@
 ---
+private: true # SEO: keep this duplicate/working page out of search results
 # Title, summary, and page position.
 linktitle: In-Class Scratchpad
 summary: In-Class Scratchpad

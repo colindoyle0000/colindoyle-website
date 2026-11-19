@@ -1,6 +1,10 @@
 ---
 linktitle: Welcome to Torts
 title: Torts (Fall 2022 to Spring 2023)
+# SEO only (not shown on the page): search/AI description and course metadata
+summary: "Free, openly licensed (CC BY-NC-SA) first-year law school Torts course materials from Professor Colin Doyle at Loyola Law School, Los Angeles: syllabus, reading assignments, class slides on compensatory and punitive damages, negligence, the reasonable person, custom and statutes, res ipsa loquitur, duty, landowner liability, medical malpractice, negligent infliction of emotional distress, causation, toxic torts, proximate cause, vicarious liability, comparative negligence and assumption of risk, strict liability, products liability, intentional torts, insurance, workers' compensation and no-fault systems, plus past midterm and final exams with commentary memos. Law professors are welcome to adapt them."
+course_seo:
+  about: ["Torts", "Negligence", "Intentional torts", "Strict liability", "Products liability", "Causation", "Proximate cause", "Duty", "Damages", "Medical malpractice", "Workers' compensation"]
 type: book # Do not modify.
 toc: false
 # Some first-year law students mistakenly assume that a legal education is primarily about understanding and memorizing legal rules. A firm grasp of legal rules and standards is necessary for law school success, but it is not sufficient. 

@@ -1,0 +1,97 @@
+{{/*
+  SEO / AI-discoverability metadata. Everything here goes in <head> and is
+  invisible to human visitors.
+
+  - Home page: schema.org Person (who Colin is, where his work lives).
+  - Publication pages: Google Scholar "Highwire Press" citation_* tags,
+    which Google Scholar, Semantic Scholar, Zotero and AI research tools
+    use to recognize a page as a scholarly paper.
+  - Course landing pages (front matter `course_seo`): schema.org Course
+    with the CC BY-NC-SA license, so the materials read as free OER.
+*/}}
+{{ $page := . }}
+{{ $person_id := printf "%s#person" site.BaseURL }}
+
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ $person_id }},
+  "name": "Colin Doyle",
+  "url": {{ site.BaseURL }},
+  "jobTitle": "Associate Professor of Law",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Loyola Law School, Los Angeles",
+    "url": "https://www.lls.edu"
+  },
+  "knowsAbout": [
+    "Artificial intelligence and law",
+    "Large language models and legal reasoning",
+    "Legal automation and access to justice",
+    "Algorithmic fairness",
+    "Pretrial risk assessment",
+    "Bail reform",
+    "Criminal justice reform",
+    "Torts",
+    "State constitutional law"
+  ],
+  "sameAs": [
+    "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3134099",
+    "https://twitter.com/ColinDoyleLaw",
+    "https://www.linkedin.com/in/colin-doyle-54315312/"
+  ]
+}
+</script>
+{{- end }}
+
+{{- if and .IsPage (eq .Type "publication") }}
+  {{ $sch := .Params.scholar | default dict }}
+  <meta name="citation_title" content="{{ .Title }}">
+  {{- range .Params.authors }}
+  <meta name="citation_author" content="{{ cond (eq . "admin") "Colin Doyle" . }}">
+  {{- end }}
+  <meta name="citation_publication_date" content="{{ $sch.date | default (.Date.Format "2006/01/02") }}">
+  {{- with $sch.journal }}<meta name="citation_journal_title" content="{{ . }}">{{ end }}
+  {{- with $sch.conference }}<meta name="citation_conference_title" content="{{ . }}">{{ end }}
+  {{- with $sch.book }}<meta name="citation_inbook_title" content="{{ . }}">{{ end }}
+  {{- with $sch.publisher }}<meta name="citation_publisher" content="{{ . }}">{{ end }}
+  {{- with $sch.institution }}<meta name="citation_technical_report_institution" content="{{ . }}">{{ end }}
+  {{- with $sch.volume }}<meta name="citation_volume" content="{{ . }}">{{ end }}
+  {{- with $sch.issue }}<meta name="citation_issue" content="{{ . }}">{{ end }}
+  {{- with $sch.firstpage }}<meta name="citation_firstpage" content="{{ . }}">{{ end }}
+  {{- with $sch.lastpage }}<meta name="citation_lastpage" content="{{ . }}">{{ end }}
+  {{- with $sch.arxiv }}<meta name="citation_arxiv_id" content="{{ . }}">{{ end }}
+  {{- with .Params.doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
+  {{- with .Resources.GetMatch (printf "%s.pdf" .File.ContentBaseName) }}
+  <meta name="citation_pdf_url" content="{{ .Permalink }}">
+  {{- end }}
+  <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+  <meta name="citation_language" content="en">
+  {{- with .Params.tags }}<meta name="citation_keywords" content="{{ delimit . "; " }}">{{ end }}
+{{- end }}
+
+{{- with .Params.course_seo }}
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": {{ $page.Title }},
+  "description": {{ $page.Params.summary }},
+  "url": {{ $page.Permalink }},
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "educationalLevel": "Law school (J.D.)",
+  {{- with .about }}"about": {{ . }},{{ end }}
+  "author": { "@id": {{ $person_id }}, "@type": "Person", "name": "Colin Doyle" },
+  "provider": {
+    "@type": "CollegeOrUniversity",
+    "name": "Loyola Law School, Los Angeles",
+    "url": "https://www.lls.edu"
+  }
+}
+</script>
+{{- end }}

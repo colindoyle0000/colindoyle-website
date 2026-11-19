@@ -25,3 +25,64 @@
   from = "/amlc/upload/*"
   to = "/amlc/upload/index.html"
   status = 200
+
+# Old, unlinked research PDF locations -> new paper pages (SEO cleanup, Nov 2026)
+[[redirects]]
+  from = "/research/my_research/pdfs/Barabas%20et%20al_2019_Technical%20Flaws%20of%20Pretrial%20Risk%20Assessments%20Raise%20Grave%20Concerns.pdf"
+  to = "/publication/technical-flaws-of-pretrial-risk-assessments/technical-flaws-of-pretrial-risk-assessments.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Barabas%20et%20al_2020_Studying%20Up.pdf"
+  to = "/publication/studying-up/studying-up.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20-%202024%20-%20LLMs%20as%20Method%20Actors%20A%20Model%20for%20Prompt%20Engineer.pdf"
+  to = "/publication/llms-as-method-actors/llms-as-method-actors.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20-%20ALL%20MODELS%20ARE%20WRONG%2C%20BUT%20ARE%20RISK%20ASSESSMENTS%20USE.pdf"
+  to = "/publication/all-models-are-wrong-but-are-risk-assessments-useful/all-models-are-wrong-but-are-risk-assessments-useful.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20-%20The%20Restatement%20%28Artificial%29%20of%20Torts.pdf"
+  to = "/publication/restatement-artificial-of-torts/restatement-artificial-of-torts.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20and%20Tucker%20-%202025%20-%20If%20You%20Give%20an%20LLM%20a%20Legal%20Practice%20Guide.pdf"
+  to = "/publication/if-you-give-an-llm-a-legal-practice-guide/if-you-give-an-llm-a-legal-practice-guide.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20et%20al.%20-%202024%20-%20Reparations%20of%20the%20horse%20Algorithmic%20reparation%20a.pdf"
+  to = "/publication/reparations-of-the-horse/reparations-of-the-horse.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Doyle%20et%20al_2019_Bail%20Reform.pdf"
+  to = "/publication/bail-reform-guide-for-policymakers/bail-reform-guide-for-policymakers.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Hopkins_Doyle_Pathways%20of%20Pretrial%20Reform.pdf"
+  to = "/publication/pathways-of-pretrial-reform/"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/How%20Algorithms%20Expose%20the%20Law.pdf"
+  to = "/publication/how-algorithms-expose-the-law/how-algorithms-expose-the-law.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/Nagrecha%20et%20al_2020_Court%20Culture%20and%20Criminal%20Law%20Reform.pdf"
+  to = "/publication/court-culture-and-criminal-law-reform/court-culture-and-criminal-law-reform.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/research/my_research/pdfs/*"
+  to = "/publication/"
+  status = 301

@@ -1,5 +1,6 @@
 ---
 title: Teaching
+summary: "Free, openly licensed (CC BY-NC-SA) law school course websites by Professor Colin Doyle: Torts, State Constitutional Law, Law and AI Lab, and Law, Algorithms, and Justice, with syllabi, slides, and past exams that other law professors can adapt."
 
 
 cms_exclude: true

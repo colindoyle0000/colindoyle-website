@@ -1,3 +1,6 @@
+---
+private: true # SEO: unlinked duplicate, keep out of search results
+---
 theme: Colin
 autoscale: true
 slidenumbers: true

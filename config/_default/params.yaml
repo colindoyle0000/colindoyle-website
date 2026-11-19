@@ -18,8 +18,8 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: ''
-    twitter: ''
+    description: 'Colin Doyle is an Associate Professor of Law at Loyola Law School, Los Angeles, who writes about artificial intelligence and legal reasoning, large language models (LLMs) and the law, algorithmic fairness, pretrial risk assessment, and bail reform. This site shares his research papers and free, openly licensed teaching materials for Torts, State Constitutional Law, and Law and AI.'
+    twitter: 'ColinDoyleLaw'
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -110,3 +110,8 @@ extensions:
 security:
   # Allow frame for embedding speaker notes in slides
   allow_frame: true
+
+# Publication pages: show the year only (exact days are often unknown)
+
+publications:
+  date_format: '2006'

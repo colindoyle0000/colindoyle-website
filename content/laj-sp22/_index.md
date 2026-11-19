@@ -1,6 +1,10 @@
 ---
 linktitle: Law, Algorithms, and Justice
 title: Law, Algorithms, and Justice (Spring 2023)
+# SEO only (not shown on the page): search/AI description and course metadata
+summary: "Free, openly licensed (CC BY-NC-SA) materials for Law, Algorithms, and Justice, a law school seminar by Professor Colin Doyle at Loyola Law School, Los Angeles, on algorithmic decision-making, risk assessment, algorithmic fairness, and AI in the legal system."
+course_seo:
+  about: ["Algorithmic fairness", "Law and technology", "Risk assessment"]
 type: book # Do not modify.
 toc: false
 ---

@@ -1,4 +1,5 @@
 ---
+private: true # SEO: keep this duplicate/working page out of search results
 title: Seating Chart
 linktitle: Seating Chart
 toc: false
