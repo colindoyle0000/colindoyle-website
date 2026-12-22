@@ -42,8 +42,20 @@ permalinks:
   categories: '/category/:slug/'
   publication_types: '/publication-type/:slug/'
 disableAliases: true
+# llms.txt and llms-full.txt: guides to the site and its research for AI tools
+outputFormats:
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+  llmsfull:
+    mediaType: text/plain
+    baseName: llms-full
+    isPlainText: true
+    notAlternative: true
 outputs:
-  home: [HTML, RSS, JSON]
+  home: [HTML, RSS, JSON, llms, llmsfull]
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos

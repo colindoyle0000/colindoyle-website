@@ -1,36 +1,37 @@
 ---
 title: Research
+summary: "Research by Colin Doyle, Associate Professor of Law at Loyola Law School, Los Angeles, on large language models and legal reasoning, legal automation and access to justice, algorithmic fairness, pretrial risk assessment, and bail reform, with links to full-text papers."
 cms_exclude: true
 toc: true
 ---
 
-[Download CV (PDF)](/uploads/Doyle_Colin_CV.pdf)
+[Download CV (PDF)](/uploads/Doyle_Colin_CV.pdf) | [All papers, with abstracts and full text](/publication/)
 
 ## Academic publications
 
 *Producing Knowledge of Law through the Study of Technology*, FIU Law Review (forthcoming 2027)
 
-[*Using Differences in State Law to Test Whether LLMs Reason or Remember*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7443478), Proceedings of the AI for Law Workshop at the 43rd International Conference on Machine Learning, 356 Proceedings of Machine Learning Research (2026) (peer-reviewed publication) (Outstanding Paper Award; Oral Presentation) (with Aaron D. Tucker)
+[*Using Differences in State Law to Test Whether LLMs Reason or Remember*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7443478), Proceedings of the AI for Law Workshop at the 43rd International Conference on Machine Learning, 356 Proceedings of Machine Learning Research (2026) (peer-reviewed publication) (Outstanding Paper Award; Oral Presentation) (with Aaron D. Tucker) [[abstract and full text](/publication/using-differences-in-state-law-to-test-whether-llms-reason-or-remember/)]
 
-[*Automation and Access to Justice*](https://direct.mit.edu/ajle/article/doi/10.1162/AJLE.a.6/134263/AUTOMATION-AND-ACCESS-TO-JUSTICE), American Journal of Law and Equality (2025)
+[*Automation and Access to Justice*](https://direct.mit.edu/ajle/article/doi/10.1162/AJLE.a.6/134263/AUTOMATION-AND-ACCESS-TO-JUSTICE), American Journal of Law and Equality (2025) [[abstract and full text](/publication/automation-and-access-to-justice/)]
 
-[*If You Give an LLM a Legal Practice Guide*](https://dl.acm.org/doi/10.1145/3709025.3712220), ACM Symposium on Computer Science and Law 194 (2025) (peer-reviewed publication) (with Aaron D. Tucker)
+[*If You Give an LLM a Legal Practice Guide*](https://dl.acm.org/doi/10.1145/3709025.3712220), ACM Symposium on Computer Science and Law 194 (2025) (peer-reviewed publication) (with Aaron D. Tucker) [[abstract and full text](/publication/if-you-give-an-llm-a-legal-practice-guide/)]
 
-[*Reparations of the Horse? Algorithmic Reparation and Overspecialized Remedies*](https://journals.sagepub.com/doi/10.1177/20539517241270670), 11 Big Data & Society (2024) (peer-reviewed publication) (with Melissa Alvarez-Garcia, Pelle Tracey, Gabriel Grill, Cedric Whitney, & Lauren M. Chambers)
+[*Reparations of the Horse? Algorithmic Reparation and Overspecialized Remedies*](https://journals.sagepub.com/doi/10.1177/20539517241270670), 11 Big Data & Society (2024) (peer-reviewed publication) (with Melissa Alvarez-Garcia, Pelle Tracey, Gabriel Grill, Cedric Whitney, & Lauren M. Chambers) [[abstract and full text](/publication/reparations-of-the-horse/)]
 
-[*All Models Are Wrong, But Are Risk Assessments Useful?*](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003149842-21/models-wrong-risk-assessments-useful-colin-doyle) American Society of Criminology Division on Corrections and Sentencing: Handbook on Pretrial Justice (2021) (invited contribution)
+[*All Models Are Wrong, But Are Risk Assessments Useful?*](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003149842-21/models-wrong-risk-assessments-useful-colin-doyle) American Society of Criminology Division on Corrections and Sentencing: Handbook on Pretrial Justice (2021) (invited contribution) [[abstract and PDF](/publication/all-models-are-wrong-but-are-risk-assessments-useful/)]
 
-[*Court Culture and Criminal Law Reform*](https://scholarship.law.duke.edu/cgi/viewcontent.cgi?article=1078&context=dlj_online), 69 Duke Law Journal Online 84 (2020) (with Mitali Nagrecha & Sharon Brett)
+[*Court Culture and Criminal Law Reform*](https://scholarship.law.duke.edu/cgi/viewcontent.cgi?article=1078&context=dlj_online), 69 Duke Law Journal Online 84 (2020) (with Mitali Nagrecha & Sharon Brett) [[abstract and full text](/publication/court-culture-and-criminal-law-reform/)]
 
-[*Studying Up: Reorienting the Study of Algorithmic Fairness Around Issues of Power*](https://dl.acm.org/doi/10.1145/3351095.3372859), ACM Conference on Fairness, Accountability, and Transparency (2020) (peer-reviewed publication) (with Chelsea Barabas, Karthik Dinakar, & JB Rubinovitz)
+[*Studying Up: Reorienting the Study of Algorithmic Fairness Around Issues of Power*](https://dl.acm.org/doi/10.1145/3351095.3372859), ACM Conference on Fairness, Accountability, and Transparency (2020) (peer-reviewed publication) (with Chelsea Barabas, Karthik Dinakar, & JB Rubinovitz) [[abstract and full text](/publication/studying-up/)]
 
-[*Principles of Pretrial Release: Reforming Bail Without Repeating Its Harms*](https://scholarlycommons.law.northwestern.edu/cgi/viewcontent.cgi?article=7639&context=jclc), 108 The Journal of Criminal Law & Criminology 679 (2018) (with Brook Hopkins & Chiraag Bains)
+[*Principles of Pretrial Release: Reforming Bail Without Repeating Its Harms*](https://scholarlycommons.law.northwestern.edu/cgi/viewcontent.cgi?article=7639&context=jclc), 108 The Journal of Criminal Law & Criminology 679 (2018) (with Brook Hopkins & Chiraag Bains) [[abstract and full text](/publication/principles-of-pretrial-release/)]
 
-[Note, *Bail Reform and Risk Assessment: The Cautionary Tale of Federal Sentencing*](https://harvardlawreview.org/wp-content/uploads/2018/02/1125-1146_Online.pdf), 131 Harvard Law Review 1125 (2018)
+[Note, *Bail Reform and Risk Assessment: The Cautionary Tale of Federal Sentencing*](https://harvardlawreview.org/wp-content/uploads/2018/02/1125-1146_Online.pdf), 131 Harvard Law Review 1125 (2018) [[abstract and full text](/publication/bail-reform-and-risk-assessment/)]
 
-[Case Comment, *Utah v. Strieff*](https://harvardlawreview.org/wp-content/uploads/2016/11/337-346_Online.pdf), 130 Harvard Law Review 337 (2016)
+[Case Comment, *Utah v. Strieff*](https://harvardlawreview.org/wp-content/uploads/2016/11/337-346_Online.pdf), 130 Harvard Law Review 337 (2016) [[abstract and full text](/publication/utah-v-strieff/)]
 
-[Recent Case, *State v. Rasabout*](https://harvardlawreview.org/wp-content/uploads/2016/03/1468-1475-Online.pdf), 129 Harvard Law Review 1469 (2016)
+[Recent Case, *State v. Rasabout*](https://harvardlawreview.org/wp-content/uploads/2016/03/1468-1475-Online.pdf), 129 Harvard Law Review 1469 (2016) [[abstract and full text](/publication/state-v-rasabout/)]
 
 ## Works in progress
 
@@ -96,9 +97,9 @@ Bail Reform Symposium, Northwestern Pritzker School of Law, 2017
 
 ## Policy publications
 
-[*Technical Flaws of Pretrial Risk Assessments Raise Grave Concerns*](https://cyber.harvard.edu/story/2019-07/technical-flaws-pretrial-risk-assessments-raise-grave-concerns) (2019) (with Chelsea Barabas & Karthik Dinakar)
+[*Technical Flaws of Pretrial Risk Assessments Raise Grave Concerns*](https://cyber.harvard.edu/story/2019-07/technical-flaws-pretrial-risk-assessments-raise-grave-concerns) (2019) (with Chelsea Barabas & Karthik Dinakar) [[abstract and full text](/publication/technical-flaws-of-pretrial-risk-assessments/)]
 
-[*Bail Reform: A Guide for State and Local Policymakers*](http://cjpp.law.harvard.edu/assets/BailReform_WEB.pdf) (2019) (with Chiraag Bains & Brook Hopkins)
+[*Bail Reform: A Guide for State and Local Policymakers*](http://cjpp.law.harvard.edu/assets/BailReform_WEB.pdf) (2019) (with Chiraag Bains & Brook Hopkins) [[abstract and full text](/publication/bail-reform-guide-for-policymakers/)]
 
 ## Columns and commentary
 
@@ -114,7 +115,7 @@ Bail Reform Symposium, Northwestern Pritzker School of Law, 2017
 
 [*NY Legislators Should Focus on Reducing Pretrial Incarceration*](https://www.law.com/newyorklawjournal/2019/03/25/ny-legislators-should-focus-on-reducing-pretrial-incarceration/), New York Law Journal (March 2019) (with Brook Hopkins)
 
-[*The Pathways of Pretrial Reform*](https://www.americanbar.org/groups/judicial/publications/judges_journal/2018/summer/the-pathways-pretrial-reform/), The American Bar Association Judges’ Journal (August 2018) (with Brook Hopkins)
+[*The Pathways of Pretrial Reform*](https://www.americanbar.org/groups/judicial/publications/judges_journal/2018/summer/the-pathways-pretrial-reform/), The American Bar Association Judges’ Journal (August 2018) (with Brook Hopkins) [[abstract](/publication/pathways-of-pretrial-reform/)]
 
 ## Current position
 

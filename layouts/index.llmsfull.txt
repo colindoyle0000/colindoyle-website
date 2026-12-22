@@ -1,0 +1,32 @@
+{{- /* Builds /llms-full.txt: every paper's citation, abstract and full text in one file. */ -}}
+# Colin Doyle: research papers, full text
+
+{{ site.Params.marketing.seo.description }}
+
+The text below was extracted automatically from PDFs, which are the versions to cite and quote. Index of the whole site: {{ "llms.txt" | absURL }}
+{{ range (where site.RegularPages "Section" "publication").ByDate.Reverse }}
+
+---
+
+# {{ .Title }}
+
+- Authors: {{ range $i, $a := .Params.authors }}{{ if $i }}, {{ end }}{{ cond (eq $a "admin") "Colin Doyle" $a }}{{ end }}
+- Published: {{ .Params.publication | plainify | htmlUnescape }}
+- Page: {{ .Permalink }}
+{{- with .Params.doi }}
+- DOI: https://doi.org/{{ . }}
+{{- end }}
+{{- with .Resources.GetMatch (printf "%s.pdf" .File.ContentBaseName) }}
+- PDF: {{ .Permalink }}
+{{- end }}
+
+## Abstract
+
+{{ .Params.abstract }}
+{{- with .Resources.GetMatch (printf "%s.txt" .File.ContentBaseName) }}
+
+## Full text
+
+{{ .Content }}
+{{- end }}
+{{- end }}

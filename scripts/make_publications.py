@@ -1,6 +1,9 @@
 """One-off generator for content/publication/<slug>/ paper pages.
 Kept in the repo so the pages can be regenerated or extended; edit PAPERS and rerun.
 Usage: python3 scripts/make_publications.py
+Only creates pages that don't exist yet: summaries and other details of existing pages have
+since been edited by hand in content/publication/<slug>/index.md, so edit them there.
+After adding a paper, run scripts/extract_fulltext.py to publish its full text.
 """
 import json, os, shutil
 P = "/Users/colindoyle/_research_no_icloud_sync/colin_cv/Publications"
@@ -120,6 +123,8 @@ def build():
     with open(f"{OUT}/_index.md", "w") as f:
         f.write('---\ntitle: Publications\nsummary: "Full-text papers by Colin Doyle, Associate Professor of Law at Loyola Law School, Los Angeles, on AI and legal reasoning, algorithmic fairness, pretrial risk assessment, and bail reform."\ncms_exclude: true\nview: 4\n---\n')
     for p in PAPERS:
+        if os.path.exists(f"{OUT}/{p['slug']}/index.md"):
+            continue
         d = f"{OUT}/{p['slug']}"; os.makedirs(d, exist_ok=True)
         fm = ["---", f"title: {q(p['title'])}", "authors:"] + [f"  - {q(a)}" for a in p["authors"]]
         fm += [f"date: {p['date']}", f"publication_types: ['{p['types']}']", f"publication: {q(p['publication'])}"]

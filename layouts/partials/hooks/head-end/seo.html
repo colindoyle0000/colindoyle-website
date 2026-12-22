@@ -13,6 +13,7 @@
 {{ $person_id := printf "%s#person" site.BaseURL }}
 
 {{- if .IsHome }}
+<link rel="alternate" type="text/plain" title="Site guide for AI tools" href="{{ "llms.txt" | absURL }}">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,6 +27,11 @@
     "name": "Loyola Law School, Los Angeles",
     "url": "https://www.lls.edu"
   },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Harvard Law School" },
+    { "@type": "CollegeOrUniversity", "name": "Boston College" }
+  ],
+  "description": {{ site.Params.marketing.seo.description }},
   "knowsAbout": [
     "Artificial intelligence and law",
     "Large language models and legal reasoning",
@@ -66,6 +72,10 @@
   {{- with .Params.doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
   {{- with .Resources.GetMatch (printf "%s.pdf" .File.ContentBaseName) }}
   <meta name="citation_pdf_url" content="{{ .Permalink }}">
+  {{- end }}
+  {{- with .Resources.GetMatch (printf "%s.txt" .File.ContentBaseName) }}
+  <link rel="alternate" type="text/plain" title="Full text" href="{{ .Permalink }}">
+  <meta name="citation_fulltext_html_url" content="{{ $page.Permalink }}">
   {{- end }}
   <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
   <meta name="citation_language" content="en">
