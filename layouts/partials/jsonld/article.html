@@ -8,9 +8,16 @@
 {{ $summary := .summary }}
 {{ $sch := $page.Params.scholar | default dict }}
 {{ $pdf := $page.Resources.GetMatch (printf "%s.pdf" $page.File.ContentBaseName) }}
+{{ $enc := slice }}
+{{ with $pdf }}{{ $enc = $enc | append (dict "@type" "MediaObject" "contentUrl" .Permalink "encodingFormat" "application/pdf") }}{{ end }}
+{{ with $page.Resources.GetMatch (printf "%s.txt" $page.File.ContentBaseName) }}{{ $enc = $enc | append (dict "@type" "MediaObject" "contentUrl" .Permalink "encodingFormat" "text/plain") }}{{ end }}
 {{ $authors := slice }}
 {{ range $page.Params.authors }}
-  {{ $authors = $authors | append (dict "@type" "Person" "name" (cond (eq . "admin") "Colin Doyle" .)) }}
+  {{ if eq . "admin" }}
+    {{ $authors = $authors | append (dict "@type" "Person" "@id" (printf "%s#person" site.BaseURL) "name" "Colin Doyle" "url" site.BaseURL "affiliation" (dict "@type" "CollegeOrUniversity" "name" "Loyola Law School, Los Angeles")) }}
+  {{ else }}
+    {{ $authors = $authors | append (dict "@type" "Person" "name" .) }}
+  {{ end }}
 {{ end }}
 {{ $venue := $sch.journal | default $sch.conference | default $sch.book | default $sch.institution }}
 {{ $schema := cond (eq $page.Type "publication") (cond (isset $sch "institution") "Report" "ScholarlyArticle") "Article" }}
@@ -25,7 +32,7 @@
   "author": {{ $authors }},
   {{- with $venue }}"isPartOf": { "@type": "PublicationIssue", "name": {{ . }}{{ with $sch.volume }}, "volumeNumber": {{ . }}{{ end }} },{{ end }}
   {{- with $page.Params.doi }}"identifier": {{ printf "https://doi.org/%s" . }}, "sameAs": {{ printf "https://doi.org/%s" . }},{{ end }}
-  {{- with $pdf }}"encoding": { "@type": "MediaObject", "contentUrl": {{ .Permalink }}, "encodingFormat": "application/pdf" },{{ end }}
+  {{- with $enc }}"encoding": {{ . }}, "isAccessibleForFree": true,{{ end }}
   {{- with $page.Params.tags }}"keywords": {{ delimit . ", " }},{{ end }}
   "inLanguage": "en",
   "abstract": {{ $page.Params.abstract | default $summary }},
